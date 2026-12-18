@@ -1,0 +1,17 @@
+{
+  "name": "web-bundle-size-tree-shaking",
+  "displayName": "Frontend Bundle Analysis, Code Splitting, and Tree Shaking (Phân tích Bundle Frontend, Code Splitting và Tree Shaking)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-bundle-size-tree-shaking",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Frontend Bundle Analysis, Code Splitting, and Tree Shaking | Phân tích Bundle Frontend, Code Splitting và Tree Shaking - Phân tích bundle JavaScript và CSS production để loại bỏ mã dư",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-bundle-size-tree-shaking (Phân tích Bundle Frontend, Code Splitting và Tree Shaking) to my current task",
+    "Validate inputs and checklist for web-bundle-size-tree-shaking"
+  ]
+}
